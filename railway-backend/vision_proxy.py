@@ -85,10 +85,11 @@ def order():
         items = data.get("items", [])
         total = data.get("total", 0)
         
-        lines = ["🚗 粉紅超跑外送", "━━━━━━━━━━━━━━━"]
+        lines = ["🚗 粉紅超跑點餐服務", "━━━━━━━━━━━━━━━"]
         for item in items:
             lines.append(f"• {item['name']} x{item['qty']} = ${item['price']}")
         lines.append("━━━━━━━━━━━━━━━")
+        lines.append(f"📍 外送：{data.get('location', '')}")
         lines.append(f"💰 合計：${total}")
         lines.append(f"🕐 時間：{data.get('time', '')}")
         
