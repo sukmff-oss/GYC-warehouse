@@ -2,7 +2,7 @@
 // 公開 bin：讀取不需要金鑰；寫入（PUT）才帶 X-Master-Key。
 const BIN = '6a6cca97da38895dfea93614';
 const LB_URL = `https://api.jsonbin.io/v3/b/${BIN}`;
-const LB_KEY = '***REMOVED_JSONBIN_HASH***';
+const LB_KEY = '';
 const NAME_KEY = 'blockade-strike-name';
 
 export function playerName() {
@@ -35,6 +35,8 @@ export function fetchLeaderboard(cb) {
 // 讀-改-寫合併，僅保留前 15 名（殺敵數排序）
 export function submitKills(kills, mapName) {
   if (!kills || kills <= 0) return;
+  // No key -> the score cannot be submitted. Reading the board still works.
+  if (!LB_KEY) return;
   const entry = { name: playerName(), kills, map: mapName || '', time: Date.now() };
   fetch(LB_URL + '/latest', { headers: { 'X-Master-Key': LB_KEY } })
     .then(r => r.json())

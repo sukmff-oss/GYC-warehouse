@@ -1761,7 +1761,10 @@ window.fmtAlertSpeech = function(msg) {
 }
 
 function speakText(text, callback) {
-  // Try MiniMax TTS first
+  // MiniMax TTS only when a key is configured. The key must live on the
+  // backend, never in the page - anyone can read it here.
+  var hasKey = (typeof MINIMAX_TTS_KEY === 'string') && MINIMAX_TTS_KEY && MINIMAX_TTS_KEY.indexOf('sk-') === 0;
+  if (hasKey) {
   fetch('https://api.minimax.io/v1/t2a_v2', {
     method: 'POST',
     headers: { 'Authorization': 'Bearer ' + MINIMAX_TTS_KEY, 'Content-Type': 'application/json' },
@@ -1786,6 +1789,17 @@ function speakText(text, callback) {
     }
     if (callback) callback();
   });
+  } else {
+    // No key configured -> use the browser speech synthesis directly
+    if ('speechSynthesis' in window) {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'zh-TW';
+      u.rate = 1.0;
+      u.pitch = 1.0;
+      speechSynthesis.speak(u);
+    }
+    if (callback) callback();
+  }
 }
 
 function parseAICommand(query) {
@@ -2731,11 +2745,13 @@ window.onerror = function(msg, src, line, col, err) {
 
 // ==================== 設定 ====================
 const STORAGE_KEY = 'gyc_v4';
-const MINIMAX_TTS_KEY = '***REMOVED_SECRET***';
+/* ⚠️ 金鑰已移除：請在 Railway 後端設 MINIMAX_TTS_KEY / JSONBIN_KEY 環境變數，
+   並改為呼叫代理端點。前端放金鑰 = 公開可讀，任何人都能盜用你的額度。 */
+const MINIMAX_TTS_KEY = '';
 const CAT_KEY = 'gyc_categories';
 const DEL_PWD = '000';
-const JSONBIN_KEY = '***REMOVED_JSONBIN_HASH***'; // JSONBin Master Key（需替換）
-const JSONBIN_ID = '69f00f9caaba8821974620d8';
+const JSONBIN_KEY = ''; // JSONBin Master Key（需替換）
+const JSONBIN_ID = '';
 const JSONBIN_URL = 'https://api.jsonbin.io/v3/b/' + JSONBIN_ID;
 
 const LINES = ['TU', 'TW', 'WO', 'WP', 'CO', '特殊', '溶劑', '助劑', '色粉', '樹酯', '其他'];
@@ -2791,6 +2807,8 @@ function getData() {
 
 // 從 JSONBin 雲端取得資料
 async function syncFromCloud() {
+ // No key -> cloud sync is off; the app keeps working on localStorage
+ if (!JSONBIN_KEY || !JSONBIN_ID) return null;
  try {
   let res = await fetch(JSONBIN_URL + '/latest', {
    headers: {'X-Master-Key': JSONBIN_KEY, 'User-Agent': 'Mozilla/5.0'}
@@ -2806,6 +2824,8 @@ async function syncFromCloud() {
 
 // 寫入 JSONBin 雲端（非同步，不卡 UI）
 function syncToCloud(data) {
+ // No key -> skip the cloud write; localStorage still saves everything
+ if (!JSONBIN_KEY || !JSONBIN_ID) return;
  let d = JSON.stringify(data);
  fetch(JSONBIN_URL, {
   method: 'PUT',
