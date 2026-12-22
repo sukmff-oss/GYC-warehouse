@@ -367,6 +367,29 @@ table.compare tr:last-child td{border-bottom:none;}
   border-top:1px solid rgba(255,255,255,0.04);
 }
 .rd-cat-label:first-child{border-top:none;padding-top:0;}
+/* ---------- 研發中心：產品截圖 ---------- */
+.rd-shot{
+  position:relative;width:100%;aspect-ratio:520/300;margin:-18px -18px 16px;
+  border-radius:16px 16px 0 0;overflow:hidden;background:#0a1220;
+  border-bottom:1px solid rgba(255,255,255,0.07);
+}
+.rd-shot img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1);
+}
+.rd-card:hover .rd-shot img{transform:scale(1.06);}
+.rd-shot-none{
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(120% 120% at 30% 20%,#15243c 0%,#0a1220 70%);
+}
+.rd-shot-icon{font-size:64px;opacity:.85;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));}
+.rd-card-shot{padding-top:14px;}
+.rd-card-shot .rd-shot{margin:-14px -18px 14px;border-radius:16px 16px 0 0;}
+@media(max-width:640px){
+  .rd-shot{aspect-ratio:16/9;margin:-14px -14px 12px;}
+  .rd-card-shot .rd-shot{margin:-14px -14px 12px;}
+  .rd-shot-icon{font-size:52px;}
+}
 .rd-card{
   background:linear-gradient(145deg,#0e1a2e 0%,#0c1528 100%);
   border:1px solid rgba(255,255,255,0.07);
@@ -530,7 +553,7 @@ table.compare tr:last-child td{border-bottom:none;}
     <a href="https://sukmff-oss.github.io/GYC-warehouse/GYC-warehouse-admin.html" target="_blank">📦 倉儲管理</a>
     <a href="#customer">客服留言</a>
     <div class="live-dot"></div>
-    <span class="nav-clock" id="nav-clock">2026/12/22 10:39 更新</span>
+    <span class="nav-clock" id="nav-clock">2026/12/22 10:57 更新</span>
   </div>
 </nav>
 
@@ -557,7 +580,7 @@ table.compare tr:last-child td{border-bottom:none;}
     <h1>國研<span>AI</span>報告</h1>
     <div class="hero-meta">
       <span>📅 2026-12-22</span>
-      <span>🕐 10:39:54 Asia/Taipei</span>
+      <span>🕐 10:57:53 Asia/Taipei</span>
       <span>📍 桃園市大園區</span>
       <span>🔄 每日 09:30 自動更新</span>
     </div>
@@ -616,23 +639,23 @@ table.compare tr:last-child td{border-bottom:none;}
     <div class="metrics-grid">
       <div class="metric-card">
         <h3>🇹🇼 台股加權</h3>
-        <div class="val">39,242.15</div>
-        <div class="sub c-dn">▼ -0.70%</div>
+        <div class="val">39,251.81</div>
+        <div class="sub c-dn">▼ -0.68%</div>
       </div>
       <div class="metric-card">
         <h3>₿ 比特幣</h3>
-        <div class="val" style="font-size:16px">45,417.00 USD</div>
-        <div class="sub c-dn">▼ -1.01%</div>
+        <div class="val" style="font-size:16px">45,394.00 USD</div>
+        <div class="sub c-dn">▼ -0.42%</div>
       </div>
       <div class="metric-card">
         <h3>🥇 黃金</h3>
-        <div class="val">3,633.90 USD</div>
-        <div class="sub c-dn">▼ -0.06%</div>
+        <div class="val">3,631.90 USD</div>
+        <div class="sub c-dn">▼ -0.11%</div>
       </div>
       <div class="metric-card">
         <h3>🛢 Brent原油</h3>
-        <div class="val" style="font-size:16px">88.54 USD</div>
-        <div class="sub c-dn">▼ -0.06%</div>
+        <div class="val" style="font-size:16px">88.57 USD</div>
+        <div class="sub c-dn">▼ -0.02%</div>
       </div>
     </div>
     <p class="legend">▲ 漲 / ▼ 跌 / ─ 持平　　資料來源：Yahoo Finance + CoinGecko（延遲 15 分鐘）</p>
@@ -640,11 +663,11 @@ table.compare tr:last-child td{border-bottom:none;}
       <table class="compare">
         <thead><tr><th>項目</th><th>昨日收盤</th><th>今日報價</th><th>漲跌金額</th><th>漲跌幅</th></tr></thead>
         <tbody>
-<tr class="dn-bg"><td class="lbl">🇹🇼 台股加權</td><td class="yes">39,520.69</td><td class="cur">39,242.15</td><td class="chg c-dn">▼ -278.54</td><td class="pct c-dn">▼ -0.70%</td></tr>
-<tr class="dn-bg"><td class="lbl">₿ BTC 比特幣</td><td class="yes">45,878.62 USD</td><td class="cur">45,417.00 USD</td><td class="chg c-dn">▼ -461.62</td><td class="pct c-dn">▼ -1.01%</td></tr>
-<tr class="dn-bg"><td class="lbl">🥇 黃金</td><td class="yes">3,635.90 USD</td><td class="cur">3,633.90 USD</td><td class="chg c-dn">▼ -2.00</td><td class="pct c-dn">▼ -0.06%</td></tr>
-<tr class="dn-bg"><td class="lbl">🛢 Brent 原油</td><td class="yes">88.59 USD</td><td class="cur">88.54 USD</td><td class="chg c-dn">▼ -0.05</td><td class="pct c-dn">▼ -0.06%</td></tr>
-<tr class="dn-bg"><td class="lbl">🛢 WTI 原油</td><td class="yes">81.67 USD</td><td class="cur">81.60 USD</td><td class="chg c-dn">▼ -0.07</td><td class="pct c-dn">▼ -0.09%</td></tr>
+<tr class="dn-bg"><td class="lbl">🇹🇼 台股加權</td><td class="yes">39,520.69</td><td class="cur">39,251.81</td><td class="chg c-dn">▼ -268.88</td><td class="pct c-dn">▼ -0.68%</td></tr>
+<tr class="dn-bg"><td class="lbl">₿ BTC 比特幣</td><td class="yes">45,585.17 USD</td><td class="cur">45,394.00 USD</td><td class="chg c-dn">▼ -191.17</td><td class="pct c-dn">▼ -0.42%</td></tr>
+<tr class="dn-bg"><td class="lbl">🥇 黃金</td><td class="yes">3,635.90 USD</td><td class="cur">3,631.90 USD</td><td class="chg c-dn">▼ -4.00</td><td class="pct c-dn">▼ -0.11%</td></tr>
+<tr class="dn-bg"><td class="lbl">🛢 Brent 原油</td><td class="yes">88.59 USD</td><td class="cur">88.57 USD</td><td class="chg c-dn">▼ -0.02</td><td class="pct c-dn">▼ -0.02%</td></tr>
+<tr class="dn-bg"><td class="lbl">🛢 WTI 原油</td><td class="yes">81.67 USD</td><td class="cur">81.61 USD</td><td class="chg c-dn">▼ -0.06</td><td class="pct c-dn">▼ -0.07%</td></tr>
         </tbody>
       </table>
     </div>
@@ -653,25 +676,25 @@ table.compare tr:last-child td{border-bottom:none;}
   <!-- 2. 熱門虛擬貨幣 -->
   <div class="card" id="crypto">
     <div class="crypto-mini-grid">
-      <div class="crypto-mini"><h4>₿ BTC</h4><div class="val c-dn">45,417.00</div><div class="sub c-dn">▼ -1.01%</div></div>
-<div class="crypto-mini"><h4>💰 ETH</h4><div class="val c-dn">1,499.95</div><div class="sub c-dn">▼ -0.55%</div></div>
-<div class="crypto-mini"><h4>🔶 SOL</h4><div class="val c-dn">57.92</div><div class="sub c-dn">▼ -1.69%</div></div>
-<div class="crypto-mini"><h4>🐕 DOGE</h4><div class="val c-dn">0.05</div><div class="sub c-dn">▼ -0.96%</div></div>
-<div class="crypto-mini"><h4>💎 ETC</h4><div class="val c-dn">4.81</div><div class="sub c-dn">▼ -3.22%</div></div>
-<div class="crypto-mini"><h4>🔷 KAS</h4><div class="val c-dn">0.02</div><div class="sub c-dn">▼ -0.89%</div></div>
+      <div class="crypto-mini"><h4>₿ BTC</h4><div class="val c-dn">45,399.00</div><div class="sub c-dn">▼ -0.42%</div></div>
+<div class="crypto-mini"><h4>💰 ETH</h4><div class="val c-up">1,500.75</div><div class="sub c-up">▲ +0.26%</div></div>
+<div class="crypto-mini"><h4>🔶 SOL</h4><div class="val c-dn">57.81</div><div class="sub c-dn">▼ -1.52%</div></div>
+<div class="crypto-mini"><h4>🐕 DOGE</h4><div class="val c-dn">0.05</div><div class="sub c-dn">▼ -0.53%</div></div>
+<div class="crypto-mini"><h4>💎 ETC</h4><div class="val c-dn">4.80</div><div class="sub c-dn">▼ -2.82%</div></div>
+<div class="crypto-mini"><h4>🔷 KAS</h4><div class="val c-dn">0.02</div><div class="sub c-dn">▼ -0.67%</div></div>
     </div>
     <div class="rank-row">
-      <div class="rank-card dn-rank">
-        <div class="rank-label">📉 跌幅最小</div>
-        <div class="rank-name c-dn">以太幣</div>
-        <div class="rank-pct c-dn">▼ -0.55%</div>
-        <div class="rank-price">現價 1,499.95 USD</div>
+      <div class="rank-card up-rank">
+        <div class="rank-label">🏆 最大漲幅</div>
+        <div class="rank-name c-up">以太幣</div>
+        <div class="rank-pct c-up">▲ +0.26%</div>
+        <div class="rank-price">現價 1,500.75 USD</div>
       </div>
       <div class="rank-card dn-rank">
         <div class="rank-label">📉 最大跌幅</div>
         <div class="rank-name c-dn">以太經典</div>
-        <div class="rank-pct c-dn">▼ -3.22%</div>
-        <div class="rank-price">現價 4.81 USD</div>
+        <div class="rank-pct c-dn">▼ -2.82%</div>
+        <div class="rank-price">現價 4.80 USD</div>
       </div>
     </div>
   </div>
@@ -684,18 +707,18 @@ table.compare tr:last-child td{border-bottom:none;}
         <tbody>
 <tr class="dn-bg"><td class="lbl"><b>台積電</b></td><td class="yes">2,195.00 元</td><td class="cur">2,165.00 元</td><td class="chg c-dn">▼ -30.00</td><td class="pct c-dn">▼ -1.37%</td></tr>
 <tr class="dn-bg"><td class="lbl"><b>鴻海</b></td><td class="yes">228.00 元</td><td class="cur">227.50 元</td><td class="chg c-dn">▼ -0.50</td><td class="pct c-dn">▼ -0.22%</td></tr>
-<tr class="up-bg"><td class="lbl"><b>聯發科</b></td><td class="yes">3,830.00 元</td><td class="cur">3,845.00 元</td><td class="chg c-up">▲ +15.00</td><td class="pct c-up">▲ +0.39%</td></tr>
-<tr class="dn-bg"><td class="lbl"><b>富邦金</b></td><td class="yes">129.50 元</td><td class="cur">127.00 元</td><td class="chg c-dn">▼ -2.50</td><td class="pct c-dn">▼ -1.93%</td></tr>
-<tr class="up-bg"><td class="lbl"><b>中信金</b></td><td class="yes">55.30 元</td><td class="cur">56.40 元</td><td class="chg c-up">▲ +1.10</td><td class="pct c-up">▲ +1.99%</td></tr>
-<tr class="dn-bg"><td class="lbl"><b>國泰金</b></td><td class="yes">96.50 元</td><td class="cur">96.40 元</td><td class="chg c-dn">▼ -0.10</td><td class="pct c-dn">▼ -0.10%</td></tr>
-<tr class="dn-bg"><td class="lbl"><b>台塑</b></td><td class="yes">61.10 元</td><td class="cur">60.30 元</td><td class="chg c-dn">▼ -0.80</td><td class="pct c-dn">▼ -1.31%</td></tr>
-<tr class="up-bg"><td class="lbl"><b>台化</b></td><td class="yes">59.70 元</td><td class="cur">60.00 元</td><td class="chg c-up">▲ +0.30</td><td class="pct c-up">▲ +0.50%</td></tr>
-<tr class="up-bg"><td class="lbl"><b>台塑化</b></td><td class="yes">73.00 元</td><td class="cur">74.50 元</td><td class="chg c-up">▲ +1.50</td><td class="pct c-up">▲ +2.05%</td></tr>
+<tr class="up-bg"><td class="lbl"><b>聯發科</b></td><td class="yes">3,830.00 元</td><td class="cur">3,850.00 元</td><td class="chg c-up">▲ +20.00</td><td class="pct c-up">▲ +0.52%</td></tr>
+<tr class="dn-bg"><td class="lbl"><b>富邦金</b></td><td class="yes">129.50 元</td><td class="cur">128.00 元</td><td class="chg c-dn">▼ -1.50</td><td class="pct c-dn">▼ -1.16%</td></tr>
+<tr class="up-bg"><td class="lbl"><b>中信金</b></td><td class="yes">55.30 元</td><td class="cur">56.80 元</td><td class="chg c-up">▲ +1.50</td><td class="pct c-up">▲ +2.71%</td></tr>
+<tr class=""><td class="lbl"><b>國泰金</b></td><td class="yes">96.50 元</td><td class="cur">96.50 元</td><td class="chg c-flat">─ +0.00</td><td class="pct c-flat">─ +0.00%</td></tr>
+<tr class="dn-bg"><td class="lbl"><b>台塑</b></td><td class="yes">61.10 元</td><td class="cur">60.50 元</td><td class="chg c-dn">▼ -0.60</td><td class="pct c-dn">▼ -0.98%</td></tr>
+<tr class="up-bg"><td class="lbl"><b>台化</b></td><td class="yes">59.70 元</td><td class="cur">60.10 元</td><td class="chg c-up">▲ +0.40</td><td class="pct c-up">▲ +0.67%</td></tr>
+<tr class="up-bg"><td class="lbl"><b>台塑化</b></td><td class="yes">73.00 元</td><td class="cur">75.00 元</td><td class="chg c-up">▲ +2.00</td><td class="pct c-up">▲ +2.74%</td></tr>
 <tr class=""><td class="lbl"><b>中華電</b></td><td class="yes">172.50 元</td><td class="cur">172.50 元</td><td class="chg c-flat">─ +0.00</td><td class="pct c-flat">─ +0.00%</td></tr>
-<tr class=""><td class="lbl"><b>統一</b></td><td class="yes">77.40 元</td><td class="cur">77.40 元</td><td class="chg c-flat">─ +0.00</td><td class="pct c-flat">─ +0.00%</td></tr>
+<tr class="up-bg"><td class="lbl"><b>統一</b></td><td class="yes">77.40 元</td><td class="cur">77.80 元</td><td class="chg c-up">▲ +0.40</td><td class="pct c-up">▲ +0.52%</td></tr>
 <tr class=""><td class="lbl"><b>長榮</b></td><td class="yes">262.00 元</td><td class="cur">262.00 元</td><td class="chg c-flat">─ +0.00</td><td class="pct c-flat">─ +0.00%</td></tr>
-<tr class="dn-bg"><td class="lbl"><b>中鋼</b></td><td class="yes">17.55 元</td><td class="cur">17.50 元</td><td class="chg c-dn">▼ -0.05</td><td class="pct c-dn">▼ -0.28%</td></tr>
-<tr class="dn-bg"><td class="lbl"><b>大立光</b></td><td class="yes">4,225.00 元</td><td class="cur">4,210.00 元</td><td class="chg c-dn">▼ -15.00</td><td class="pct c-dn">▼ -0.36%</td></tr>
+<tr class=""><td class="lbl"><b>中鋼</b></td><td class="yes">17.55 元</td><td class="cur">17.55 元</td><td class="chg c-flat">─ +0.00</td><td class="pct c-flat">─ +0.00%</td></tr>
+<tr class="up-bg"><td class="lbl"><b>大立光</b></td><td class="yes">4,225.00 元</td><td class="cur">4,235.00 元</td><td class="chg c-up">▲ +10.00</td><td class="pct c-up">▲ +0.24%</td></tr>
         </tbody>
       </table>
     </div>
@@ -793,13 +816,13 @@ table.compare tr:last-child td{border-bottom:none;}
         </div>
         <div class="weather-card">
           <h3>溫度</h3>
-          <div class="val">21.2°C</div>
+          <div class="val">21.6°C</div>
           <div class="sub">晴朗</div>
         </div>
         <div class="weather-card">
           <h3>濕度</h3>
-          <div class="val">62%</div>
-          <div class="sub">體感 19.9°C</div>
+          <div class="val">60%</div>
+          <div class="sub">體感 20.3°C</div>
         </div>
       </div>
       </div>
@@ -828,11 +851,11 @@ table.compare tr:last-child td{border-bottom:none;}
 <!-- 新聞（滿寬）-->
 <div class="container" style="padding-top:0">
   <div class="card" id="news">
-    <div class="news-grid"><a class="news-item" href="https://tw.stock.yahoo.com/news/%E7%BE%85%E6%8A%80%E7%99%BC%E8%A1%A8-g-pro-x3-superstrike-023132024.html" target="_blank"><div class="emoji">🇹🇼</div><div><div class="title">羅技發表 G Pro X3 Superstrike 電競滑鼠 要價 200 美元升級幅度有限</div><div class="desc">商傳媒｜何映辰／台北報導電腦周邊大廠羅技（Logitech）推出全新旗艦電競滑鼠 G Pro X3 Superstrike。這款新機是 2026 年 2 月問世的 G Pro X2 Superstrike 的後續機種，官方定價來到 200 美元（約合新台幣 6,400 元），相比前代顯著調漲，在追求極致硬體規格的同時，也引來外媒對其性價比的質疑。 G Pro X3 Superstrike 延續採用</div><span class="source">Yahoo News · 今日</span></div></a><a class="news-item" href="https://tw.news.yahoo.com/%E7%BE%8E%E9%80%9A%E9%81%8Eai%E6%99%B6%E7%89%87%E7%AE%A1%E8%A3%BD%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88%E5%8F%B0%E8%82%A122%E6%97%A5%E5%8F%97%E6%8C%AB-%E8%A8%98%E6%86%B6%E9%AB%94%E8%8F%AF%E9%82%A6%E9%A0%98%E6%BC%B2%E8%B5%B0%E9%AB%98-022315094.html" target="_blank"><div class="emoji">📈</div><div><div class="title">美通過AI晶片管製出口法案台股22日受挫 記憶體華邦領漲走高</div><div class="desc">受美國參眾兩院21日通過最嚴格的AI晶片管製出口法案影響，台股22日開盤台積電(2330)首當其衝股價開低走低，拖累大盤指數開低走低，開盤後25分整體盤面表現，漲幅前三大類股依序為數位雲端、油電燃氣及運 […]</div><span class="source">Yahoo News · 今日</span></div></a><a class="news-item" href="https://tw.stock.yahoo.com/news/%E6%BE%B3%E6%B4%B2%E5%A4%AE%E8%A1%8C%E6%9C%83%E8%AD%B0%E8%A8%98%E9%8C%84%E9%A1%AF%E7%A4%BA-%E6%9A%AB%E5%81%9C%E5%8D%87%E6%81%AF%E6%97%A8%E5%9C%A8%E7%AD%89%E5%BE%85%E6%96%B0%E6%95%B8%E6%93%9A%E5%8F%8A%E8%A9%95%E4%BC%B0%E6%94%BF%E7%AD%96%E6%95%88%E5%8A%9B-021336716.html" target="_blank"><div class="emoji">🇹🇼</div><div><div class="title">澳洲央行會議記錄顯示，暫停升息旨在等待新數據及評估政策效力</div><div class="desc">【財訊快報／劉敏夫】外電報導指出，澳洲央行12月會議記錄顯示，該行兩週前維持利率不變，以等待更多訊息並評估此前緊縮政策對經濟的影響。澳洲央行週二在雪梨公佈了為期兩天會議的記錄。記錄顯示，央行政策委員一致認為，等待更多關於當前現金利率設定將如何影響經濟的訊息是合理的。此次會議維持現金利率在4.85%的18年高點不變。決策委員強調，相信通膨率將在合理時間內回到央行2-3%目標區間，這一點很重要，而這可</div><span class="source">Yahoo News · 今日</span></div></a><a class="news-item" href="https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A111%E6%9C%88%E9%87%8D%E6%8C%AB%E9%80%BE4%E5%8D%83%E9%BB%9E-%E5%88%B8%E5%95%86%E5%96%AE%E6%9C%88%E7%8D%B2%E5%88%A9%E9%A9%9F%E9%99%8D%E9%80%BE%E5%85%AB%E6%88%90-021002980.html" target="_blank"><div class="emoji">📈</div><div><div class="title">台股11月重挫逾4千點 券商單月獲利驟降逾八成</div><div class="desc">圖／示意圖商傳媒｜何映辰／台北報導根據《中央通訊社》報導，臺灣證券交易所公布最新數據，台灣全體證券商2026年11月稅後淨利為新台幣14.02億元，較10月大幅衰退81.36%。獲利驟減的主因在於資本市場劇烈震盪，拖累券商自營與承銷業務虧損擴大。 臺灣證券交易所指出，市場對人工智慧（AI）發展前景浮現擔憂，引發股市調節賣壓，導致加權指數在11月單月下挫4,092.28點，跌幅達9.05%。在股市回</div><span class="source">Yahoo News · 今日</span></div></a></div>
+    <div class="news-grid"><a class="news-item" href="https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1etf%E5%8F%97%E7%9B%8A%E4%BA%BA%E7%BA%8C%E5%89%B5%E9%AB%98-00919%E9%80%A33%E5%91%A8%E4%BA%BA%E6%B0%A3%E7%8E%8B-024235312.html" target="_blank"><div class="emoji">📈</div><div><div class="title">台股ETF受益人續創高　00919連3周人氣王</div><div class="desc">[NOWNEWS今日新聞]受到美股科技股強勁反彈、費城半導體指數大漲激勵，台股上周上漲1622.99點，投資人搶反彈進場台股ETF，也讓台股ETF受益人續創新高。根據集保戶股權分散12月18日最新統計...</div><span class="source">Yahoo News · 今日</span></div></a><a class="news-item" href="https://tw.news.yahoo.com/%E5%8D%8A%E5%B0%8E%E9%AB%94%E4%B8%8B%E6%8E%A2%E5%8A%9B%E9%81%93%E6%B2%89-%E6%B2%B9%E9%9B%BB-%E6%95%B8%E4%BD%8D%E9%9B%B2%E7%AB%AF%E9%A1%9E%E8%82%A1%E6%92%90%E7%9B%A4-023356497.html" target="_blank"><div class="emoji">🇹🇼</div><div><div class="title">半導體下探力道沉　油電、數位雲端類股撐盤</div><div class="desc">[NOWNEWS今日新聞]台股今（22）日受到美國AI晶片管制影響，今日開盤持續下探，雖然後續跌幅收斂，甚至一度翻紅，但也僅是曇花一現，又陷入平盤之下。截至10時30分，台股跌至39181點，下探33...</div><span class="source">Yahoo News · 今日</span></div></a><a class="news-item" href="https://tw.stock.yahoo.com/news/%E7%BE%85%E6%8A%80%E7%99%BC%E8%A1%A8-g-pro-x3-superstrike-023132024.html" target="_blank"><div class="emoji">🇹🇼</div><div><div class="title">羅技發表 G Pro X3 Superstrike 電競滑鼠 要價 200 美元升級幅度有限</div><div class="desc">商傳媒｜何映辰／台北報導電腦周邊大廠羅技（Logitech）推出全新旗艦電競滑鼠 G Pro X3 Superstrike。這款新機是 2026 年 2 月問世的 G Pro X2 Superstrike 的後續機種，官方定價來到 200 美元（約合新台幣 6,400 元），相比前代顯著調漲，在追求極致硬體規格的同時，也引來外媒對其性價比的質疑。 G Pro X3 Superstrike 延續採用</div><span class="source">Yahoo News · 今日</span></div></a><a class="news-item" href="https://tw.stock.yahoo.com/news/%E9%80%9A%E8%86%A8%E9%AB%98%E6%BC%B2%E6%93%94%E6%86%82-%E7%BE%8E%E5%85%83%E8%B5%B0%E5%8D%87-%E4%BA%9E%E6%B4%B2%E9%BB%83%E9%87%91%E7%8F%BE%E8%B2%A8%E7%9B%A4%E4%B8%AD%E4%B8%8B%E8%B7%8C0-11-022856677.html" target="_blank"><div class="emoji">🇹🇼</div><div><div class="title">通膨高漲擔憂＋美元走升，亞洲黃金現貨盤中下跌0.11%</div><div class="desc">【財訊快報／劉敏夫】亞洲金價週二盤中下跌，因近期能源價格上漲加劇了通膨擔憂，加上美元匯價走升，削弱了黃金的投資吸引力。亞洲黃金現貨價格盤中下跌3.81美元或0.11%，報每盎司3,616.00美元。週二亞洲匯市美元兌換一籃子主要貨幣走升，追蹤美元兌換6種主要貨幣的美元指數上升0.07%。美元走升，讓以美元計價的黃金對持有其他貨幣的投資人來說相對昂貴。週一布蘭特原油期貨價格上漲，來到每桶約82美元的</div><span class="source">Yahoo News · 今日</span></div></a></div>
   </div>
 
   <div class="card" id="video">
-    <div class="news-grid"><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/HC83Nr5AzDE" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/HC83Nr5AzDE/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/HC83Nr5AzDE" target="_blank">三立新聞網 SETN</a></div><div class="desc">三立新聞網 SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/SjaGo6icUFI" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/SjaGo6icUFI/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/SjaGo6icUFI" target="_blank">【#原音重現】蔣萬安戰鬥內閣遭轟酬庸…北市社會局長確定換人！姚淑文卸任前提夏莉絲、女童案稱「我已非常盡力跟努力」｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/MdkUcVnwdAA" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/MdkUcVnwdAA/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/MdkUcVnwdAA" target="_blank">醫院副院長涉性騷辯「她主動找我」被打臉！遭起訴改認罪和解、判1.5年緩刑｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/bZt_ij_Ut8I" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/bZt_ij_Ut8I/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/bZt_ij_Ut8I" target="_blank">世界球王首局只拿4分！羽球人機大戰石宇奇遭AI慘電 直呼難預判｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/0Pt-GQXm3Xc" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/0Pt-GQXm3Xc/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/0Pt-GQXm3Xc" target="_blank">聖誕節挑戰寒流「下探6度」！先飆29度再急凍 最冷時段曝光 把握三天好天氣 各地晴朗穩定  冬至進補暖身！吃湯圓象徵圓滿 吃紅豆驅寒添福｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/XiLnjkVVf9s" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/XiLnjkVVf9s/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/XiLnjkVVf9s" target="_blank">"讓你們失望了"黃仁勳年終信曝 向員工致歉 傳以"神秘嘉賓"身分出席CES? 黃仁勳:全力以赴｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div></div>
+    <div class="news-grid"><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/quSag4IiuGI" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/quSag4IiuGI/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/quSag4IiuGI" target="_blank">彰化鹿港奪命路口釀死！越南移工遭貨車猛撞噴飛 送醫搶救宣告不治｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/xewYQjD35Ew" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/xewYQjD35Ew/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/xewYQjD35Ew" target="_blank">美眾院壓倒性通過晶片出口管制法抗中國！已送交川普簽署、恐衝擊台灣半導體鏈｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/OJMLrKW29eg" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/OJMLrKW29eg/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/OJMLrKW29eg" target="_blank">今冬至！命理師曝「7大轉運秘訣」　1禁忌別犯：錯過就要等明年！南門市場湧人潮搶購湯圓 業者加班趕工急備貨2萬顆｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/HC83Nr5AzDE" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/HC83Nr5AzDE/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/HC83Nr5AzDE" target="_blank">蕭敬嚴酸爆楊智伃出線因為人才都被他鬥走啦！質疑國民黨打造「新版徐巧芯」這就是你們要的青年樣貌？檢驗楊智伃經歷 蕭敬嚴狠酸：水來的？｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/KtXvTlYiV8Q" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/KtXvTlYiV8Q/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/KtXvTlYiV8Q" target="_blank">三立新聞網 SETN</a></div><div class="desc">三立新聞網 SETN · YouTube</div></div></div><div class="video-item"><a class="video-thumb-link" href="https://youtu.be/SjaGo6icUFI" target="_blank"><div class="video-embed"><img src="https://img.youtube.com/vi/SjaGo6icUFI/mqdefault.jpg" alt="thumbnail" loading="lazy"><div class="play-overlay">▶</div></div></a><div class="video-meta"><div class="title"><a href="https://youtu.be/SjaGo6icUFI" target="_blank">【#原音重現】蔣萬安戰鬥內閣遭轟酬庸…北市社會局長確定換人！姚淑文卸任前提夏莉絲、女童案稱「我已非常盡力跟努力」｜三立新聞網 SETN.com</a></div><div class="desc">三立新聞網SETN · YouTube</div></div></div></div>
   </div>
 
   <div class="card" id="ai-research">
@@ -869,61 +892,8 @@ table.compare tr:last-child td{border-bottom:none;}
         <div class="rd-stat"><span class="rd-stat-n">7</span><span class="rd-stat-l">規劃中</span></div>
       </div>
     </div>
-    <div class="rd-grid"><div class="rd-card">
-  <div class="rd-card-header">
-    <span class="rd-icon">🎬</span>
-    <span class="rd-status rd-status-live">已發布</span>
-  </div>
-  <div class="rd-card-name">MoneyPrinterTurbo 修改版</div>
-  <div class="rd-card-desc">文字 → AI 圖片 → 影片，一站式短影音工廠。整合 MiniMax 大語言模型、Pexels 影片素材庫、繁體中文語音。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">MiniMax-M2.7</span><span class="rd-tech-tag">Pexels API</span><span class="rd-tech-tag">FFmpeg</span><span class="rd-tech-tag">Streamlit</span><span class="rd-tech-tag">edge-tts</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="/mnt/c/Users/SUKM/Desktop/冰淇淋少女.mp4" target="_blank">▶ 冰淇淋少女.mp4 ↗</a></div>
-</div><div class="rd-card">
-  <div class="rd-card-header">
-    <span class="rd-icon">📱</span>
-    <span class="rd-status rd-status-live">已發布</span>
-  </div>
-  <div class="rd-card-name">記憶體清理</div>
-  <div class="rd-card-desc">一鍵釋放 Android 記憶體，智慧型回收後台進程。已成功上架 Redmi 15 5G、Samsung SM-A546E。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">Android Studio</span><span class="rd-tech-tag">Java</span><span class="rd-tech-tag">ActivityManager</span><span class="rd-tech-tag">Material Design</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://files.catbox.moe/lofpzl.apk" target="_blank">⬇️ 下載 APK ↗</a></div>
-</div><div class="rd-cat-label">📱 手機 APP / LINE 系統</div><div class="rd-card">
-  <div class="rd-card-header">
-    <span class="rd-icon">💬</span>
-    <span class="rd-status rd-status-live">已發布</span>
-  </div>
-  <div class="rd-card-name">LINE 點餐整合系統</div>
-  <div class="rd-card-desc">LINE 點餐 + 廚房面板 + 主動推播通知。顧客LINE下單、廚房即時接收、Google Sheets 記錄。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">LINE Bot</span><span class="rd-tech-tag">Google Apps Script</span><span class="rd-tech-tag">GitHub Pages</span><span class="rd-tech-tag">LIFF</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/pink-run-order/kitchen.html" target="_blank">🔗 開始點餐 ↗</a></div>
-</div><div class="rd-cat-label">🎮 網頁遊戲</div><div class="rd-card">
-  <div class="rd-card-header">
-    <span class="rd-icon">🎮</span>
-    <span class="rd-status rd-status-live">已發布</span>
-  </div>
-  <div class="rd-card-name">銀河街戰士</div>
-  <div class="rd-card-desc">9:16 直向飛機大戰，100級系統、無人機群、魔王頭目戰、全球排行榜。手機流暢運行。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">Canvas API</span><span class="rd-tech-tag">localStorage</span><span class="rd-tech-tag">JSONBin API</span><span class="rd-tech-tag">PWA</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/galaxy-game/" target="_blank">🚀 開始遊戲 ↗</a></div>
-</div><div class="rd-card">
-  <div class="rd-card-header">
-    <span class="rd-icon">🥊</span>
-    <span class="rd-status rd-status-live">已發布</span>
-  </div>
-  <div class="rd-card-name">街頭格鬥</div>
-  <div class="rd-card-desc">全螢幕角色格鬥遊戲，5波敵人 + 紫色魔王，噴血特效、Combo 顯示、WASD 移動。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">HTML5 Canvas</span><span class="rd-tech-tag">JavaScript</span><span class="rd-tech-tag">Web Audio</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://files.catbox.moe/gsf6ut.html" target="_blank">🥊 開始格鬥 ↗</a></div>
-</div><div class="rd-card">
-  <div class="rd-card-header">
-    <span class="rd-icon">🎈</span>
-    <span class="rd-status rd-status-live">已發布</span>
-  </div>
-  <div class="rd-card-name">氣球小丑_FPS</div>
-  <div class="rd-card-desc">3D 地鐵場景 FPS，100級系統、小丑BOSS、飛鏢技能、無人機導彈、道具掉落、雙槍模式。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">Three.js</span><span class="rd-tech-tag">WebGL</span><span class="rd-tech-tag">Web Audio</span><span class="rd-tech-tag">FPS</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/galaxy-game/metro-runner.html" target="_blank">🎈 開始射擊 ↗</a></div>
-</div><div class="rd-card">
+    <div class="rd-grid"><div class="rd-cat-label">🎮 遊戲開發</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/chick-run.jpg" alt="小雞快跑 畫面" loading="lazy"></div>
   <div class="rd-card-header">
     <span class="rd-icon">🐔</span>
     <span class="rd-status rd-status-live">已發布</span>
@@ -931,8 +901,9 @@ table.compare tr:last-child td{border-bottom:none;}
   <div class="rd-card-name">小雞快跑</div>
   <div class="rd-card-desc">3D 對戰觀戰秀：10 名 Bot 自動對戰，警察護送小雞回 A 點、歹徒搶 B 點。4 張地圖輪替（聖誕小鎮・櫻花小鎮・廢棄工廠・PK競技場）＋中文語音播報。</div>
   <div class="rd-card-tech"><span class="rd-tech-tag">Three.js</span><span class="rd-tech-tag">WebGL</span><span class="rd-tech-tag">Web Audio</span><span class="rd-tech-tag">4 張地圖</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="/GYC-warehouse/games/chick-run.html" target="_blank">🐔 開始觀戰 ↗</a></div>
-</div><div class="rd-card">
+  <div class="rd-card-links"><a class="rd-link" href="/GYC-warehouse/games/chick-run.html" target="_blank" rel="noopener noreferrer">🐔 開始觀戰 ↗</a></div>
+</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/cs2-5v5.jpg" alt="CS2 手機版 5v5 PK 畫面" loading="lazy"></div>
   <div class="rd-card-header">
     <span class="rd-icon">🎯</span>
     <span class="rd-status rd-status-live">已發布</span>
@@ -940,34 +911,87 @@ table.compare tr:last-child td{border-bottom:none;}
   <div class="rd-card-name">CS2 手機版 5v5 PK</div>
   <div class="rd-card-desc">手機版 CS 射擊：5v5 各 5 名 Bot 對戰，玩家可加入 CT/T 隊。第一人稱、準心、開鏡 ADS、跳躍、牆上彈孔、英雄聯盟擊殺音效。</div>
   <div class="rd-card-tech"><span class="rd-tech-tag">Three.js</span><span class="rd-tech-tag">FPS</span><span class="rd-tech-tag">Web Audio</span><span class="rd-tech-tag">離線自足</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="/GYC-warehouse/games/cs2-5v5.html" target="_blank">🎯 開始對戰 ↗</a></div>
-</div><div class="rd-cat-label">📦 倉儲管理 / 🎤 卡拉OK</div><div class="rd-card">
+  <div class="rd-card-links"><a class="rd-link" href="/GYC-warehouse/games/cs2-5v5.html" target="_blank" rel="noopener noreferrer">🎯 開始對戰 ↗</a></div>
+</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/galaxy.jpg" alt="銀河街戰士 畫面" loading="lazy"></div>
   <div class="rd-card-header">
-    <span class="rd-icon">💰</span>
+    <span class="rd-icon">🚀</span>
     <span class="rd-status rd-status-live">已發布</span>
   </div>
-  <div class="rd-card-name">存錢發大財</div>
-  <div class="rd-card-desc">3D精美版存錢遊戲，30%中獎率、額外獎金10%、硬幣噴發特效、手機PC雙支援。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">HTML5</span><span class="rd-tech-tag">CSS3</span><span class="rd-tech-tag">JavaScript</span><span class="rd-tech-tag">localStorage</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/heart-reward-system/" target="_blank">💰 開始存錢 ↗</a></div>
-</div><div class="rd-card">
+  <div class="rd-card-name">銀河街戰士</div>
+  <div class="rd-card-desc">9:16 直向飛機大戰，100 級系統、無人機群、魔王頭目戰、全球排行榜。手機流暢運行。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">Canvas API</span><span class="rd-tech-tag">localStorage</span><span class="rd-tech-tag">JSONBin API</span><span class="rd-tech-tag">PWA</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/galaxy-game/" target="_blank" rel="noopener noreferrer">🚀 開始遊戲 ↗</a></div>
+</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/street-fight.jpg" alt="街頭格鬥 畫面" loading="lazy"></div>
+  <div class="rd-card-header">
+    <span class="rd-icon">🥊</span>
+    <span class="rd-status rd-status-live">已發布</span>
+  </div>
+  <div class="rd-card-name">街頭格鬥</div>
+  <div class="rd-card-desc">全螢幕角色格鬥遊戲，5 波敵人 + 紫色魔王，噴血特效、Combo 顯示、WASD 移動。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">HTML5 Canvas</span><span class="rd-tech-tag">JavaScript</span><span class="rd-tech-tag">Web Audio</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://files.catbox.moe/gsf6ut.html" target="_blank" rel="noopener noreferrer">🥊 開始格鬥 ↗</a></div>
+</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/balloon-clown.jpg" alt="氣球小丑_FPS 畫面" loading="lazy"></div>
+  <div class="rd-card-header">
+    <span class="rd-icon">🎈</span>
+    <span class="rd-status rd-status-live">已發布</span>
+  </div>
+  <div class="rd-card-name">氣球小丑_FPS</div>
+  <div class="rd-card-desc">3D 地鐵場景 FPS，100 級系統、小丑 BOSS、飛鏢技能、無人機導彈、道具掉落、雙槍模式。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">Three.js</span><span class="rd-tech-tag">WebGL</span><span class="rd-tech-tag">Web Audio</span><span class="rd-tech-tag">FPS</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/galaxy-game/metro-runner.html" target="_blank" rel="noopener noreferrer">🎈 開始射擊 ↗</a></div>
+</div><div class="rd-cat-label">⚙️ 系統開發</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/line-order.jpg" alt="LINE 點餐整合系統 畫面" loading="lazy"></div>
+  <div class="rd-card-header">
+    <span class="rd-icon">🍽️</span>
+    <span class="rd-status rd-status-live">已發布</span>
+  </div>
+  <div class="rd-card-name">LINE 點餐整合系統</div>
+  <div class="rd-card-desc">LINE Bot + Google Apps Script 點餐流程，拍照建單、標籤列印、前後端整合。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">LINE Bot</span><span class="rd-tech-tag">Google Apps Script</span><span class="rd-tech-tag">GitHub Pages</span><span class="rd-tech-tag">LIFF</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/pink-run-order/kitchen.html" target="_blank" rel="noopener noreferrer">🔗 開始點餐 ↗</a></div>
+</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/warehouse.jpg" alt="國研化工智能倉儲管理系統 畫面" loading="lazy"></div>
   <div class="rd-card-header">
     <span class="rd-icon">📦</span>
     <span class="rd-status rd-status-live">已發布</span>
   </div>
   <div class="rd-card-name">國研化工智能倉儲管理系統</div>
-  <div class="rd-card-desc">88項產品即時庫存、入出庫作業、業務報價、標籤列印、Google Sheets 同步。蘇董、蕭志成、莊俊三層權限。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">localStorage</span><span class="rd-tech-tag">JSONBin API</span><span class="rd-tech-tag">PyMuPDF</span><span class="rd-tech-tag">ReportLab</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/GYC-warehouse/" target="_blank">🌐 線上系統 ↗</a></div>
-</div><div class="rd-card">
+  <div class="rd-card-desc">員工出入庫管理：庫存查詢、入庫／出庫作業、雲端同步，支援手機掃描直接開啟。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">localStorage</span><span class="rd-tech-tag">JSONBin API</span><span class="rd-tech-tag">GitHub Pages</span><span class="rd-tech-tag">PWA</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/GYC-warehouse/admin_new.html" target="_blank" rel="noopener noreferrer">🔗 進入系統 ↗</a></div>
+</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/ktv.jpg" alt="KTV 點唱系統 畫面" loading="lazy"></div>
   <div class="rd-card-header">
     <span class="rd-icon">🎤</span>
     <span class="rd-status rd-status-live">已發布</span>
   </div>
   <div class="rd-card-name">KTV 點唱系統</div>
-  <div class="rd-card-desc">YouTube 嵌入式 KTV 播放器，69首歌曲、語音回饋、直向全螢幕。蘇董專屬歡唱設定。</div>
-  <div class="rd-card-tech"><span class="rd-tech-tag">YouTube IFrame API</span><span class="rd-tech-tag">HTML5</span><span class="rd-tech-tag">JavaScript</span></div>
-  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/ktv-song/" target="_blank">🎵 開始點歌 ↗</a></div>
+  <div class="rd-card-desc">YouTube 歌曲點唱與歌單管理，手機操作介面，支援多人點歌與播放佇列。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">YouTube API</span><span class="rd-tech-tag">JavaScript</span><span class="rd-tech-tag">響應式介面</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/ktv-song/" target="_blank" rel="noopener noreferrer">🔗 開始點唱 ↗</a></div>
+</div><div class="rd-cat-label">📱 APP 開發</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot rd-shot-none"><span class="rd-shot-icon">🧹</span></div>
+  <div class="rd-card-header">
+    <span class="rd-icon">🧹</span>
+    <span class="rd-status rd-status-live">已發布</span>
+  </div>
+  <div class="rd-card-name">記憶體清理</div>
+  <div class="rd-card-desc">Android 記憶體清理工具，一鍵釋放記憶體、提升手機流暢度。安裝包直接下載。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">Android</span><span class="rd-tech-tag">APK</span><span class="rd-tech-tag">記憶體優化</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://files.catbox.moe/lofpzl.apk" target="_blank" rel="noopener noreferrer">⬇️ 下載 APK ↗</a></div>
+</div><div class="rd-cat-label">🧰 工具開發</div><div class="rd-card rd-card-shot">
+  <div class="rd-shot"><img src="/GYC-warehouse/rd-shots/savings.jpg" alt="存錢發大財 畫面" loading="lazy"></div>
+  <div class="rd-card-header">
+    <span class="rd-icon">💰</span>
+    <span class="rd-status rd-status-live">已發布</span>
+  </div>
+  <div class="rd-card-name">存錢發大財</div>
+  <div class="rd-card-desc">3D 精美版存錢遊戲，30% 中獎率、額外獎金 10%、硬幣噴發特效，手機 PC 雙支援。</div>
+  <div class="rd-card-tech"><span class="rd-tech-tag">HTML5</span><span class="rd-tech-tag">CSS 動畫</span><span class="rd-tech-tag">3D 硬幣特效</span></div>
+  <div class="rd-card-links"><a class="rd-link" href="https://sukmff-oss.github.io/heart-reward-system/" target="_blank" rel="noopener noreferrer">🔗 開始存錢 ↗</a></div>
 </div><div class="rd-cat-label">🔮 即將推出</div><div class="rd-card-placeholder">
     <span class="rd-icon">🔐</span>
     <div class="rd-card-name">會員系統 App</div>
@@ -1093,7 +1117,7 @@ table.compare tr:last-child td{border-bottom:none;}
 <div class="footer">
   <div class="brand">國研<span>AI</span>報告</div>
   <p>© 2026 國研AI科技股份有限公司 · 本報告僅供內部參考，不構成投資建議。</p>
-  <p style="margin-top:4px">自動發報系統 v3.0 · 更新時間 2026-12-22 10:39:54</p>
+  <p style="margin-top:4px">自動發報系統 v3.0 · 更新時間 2026-12-22 10:57:53</p>
 </div>
 
 </div>
